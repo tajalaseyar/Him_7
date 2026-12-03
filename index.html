@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Question 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+
+    <section id="questionScreen">
+
+      <!-- Bear and panda illustration -->
+      <svg class="art" viewBox="0 0 320 235">
+        <rect x="18" y="8" width="284" height="216"
+          rx="24" fill="#f4fbf5"/>
+
+        <!-- Bear ears -->
+        <circle cx="105" cy="77" r="22" fill="#dca66f"/>
+        <circle cx="209" cy="77" r="22" fill="#dca66f"/>
+
+        <!-- Bear face -->
+        <ellipse cx="157" cy="140" rx="75" ry="79"
+          fill="#dca66f" stroke="#776b69" stroke-width="4"/>
+
+        <ellipse cx="129" cy="135" rx="9" ry="12" fill="#655d62"/>
+        <ellipse cx="181" cy="135" rx="9" ry="12" fill="#655d62"/>
+        <ellipse cx="155" cy="157" rx="17" ry="12" fill="#f5d4c8"/>
+
+        <path d="M149 157 Q157 166 165 157"
+          fill="none" stroke="#75656a" stroke-width="3"/>
+
+        <circle cx="111" cy="157" r="12" fill="#ef9eaa"/>
+        <circle cx="199" cy="157" r="12" fill="#ef9eaa"/>
+
+        <path d="M85 210 Q78 177 107 174 Q135 170 143 211"
+          fill="#dca66f" stroke="#776b69" stroke-width="4"/>
+
+        <path d="M177 211 Q184 177 211 174 Q239 177 235 211"
+          fill="#dca66f" stroke="#776b69" stroke-width="4"/>
+
+        <path d="M143 185 Q160 204 178 185"
+          fill="none" stroke="#776b69" stroke-width="5"
+          stroke-linecap="round"/>
+
+        <text x="246" y="48" font-size="30" fill="#f3a0b6">♥️</text>
+        <text x="55" y="60" font-size="25" fill="#f3a0b6">♥️</text>
+      </svg>
+
+      <h1>Do you love me?</h1>
+
+      <div class="buttons" id="buttonArea">
+        <button id="yesBtn">Yes 💗</button>
+        <button id="noBtn">No 🙈</button>
+      </div>
+
+      <p class="hint">Choose carefully... 🤭</p>
+
+    </section>
+
+    <section id="resultScreen" class="hidden">
+
+      <!-- Hugging bear and panda -->
+      <svg class="art" viewBox="0 0 320 235">
+        <rect x="18" y="8" width="284" height="216"
+          rx="24" fill="#f4fbf5"/>
+
+        <!-- Bear -->
+        <circle cx="195" cy="92" r="22" fill="#dca66f"/>
+        <circle cx="257" cy="92" r="22" fill="#dca66f"/>
+
+        <ellipse cx="226" cy="143" rx="66" ry="72"
+          fill="#dca66f" stroke="#776b69" stroke-width="4"/>
+
+        <ellipse cx="205" cy="139" rx="8" ry="11" fill="#655d62"/>
+        <ellipse cx="246" cy="139" rx="8" ry="11" fill="#655d62"/>
+
+        <ellipse cx="226" cy="158" rx="15" ry="11" fill="#f5d4c8"/>
+
+        <!-- Panda -->
+        <circle cx="85" cy="95" r="23" fill="white"/>
+        <circle cx="147" cy="95" r="23" fill="white"/>
+
+        <ellipse cx="116" cy="145" rx="67" ry="72"
+          fill="white" stroke="#77717a" stroke-width="4"/>
+
+        <ellipse cx="95" cy="137" rx="15" ry="20"
+          fill="#77717a" transform="rotate(25 95 137)"/>
+
+        <ellipse cx="137" cy="137" rx="15" ry="20"
+          fill="#77717a" transform="rotate(-25 137 137)"/>
+
+        <circle cx="98" cy="136" r="5" fill="white"/>
+        <circle cx="135" cy="136" r="5" fill="white"/>
+
+        <ellipse cx="116" cy="158" rx="12" ry="9" fill="#77717a"/>
+
+        <!-- Hugging arms -->
+        <path d="M145 179 Q172 155 187 179"
+          fill="none" stroke="#77717a" stroke-width="12"
+          stroke-linecap="round"/>
+
+        <path d="M156 188 Q177 207 198 185"
+          fill="none" stroke="#dca66f" stroke-width="12"
+          stroke-linecap="round"/>
+
+        <text x="45" y="55" font-size="30" fill="#f3a0b6">♥️</text>
+        <text x="240" y="48" font-size="30" fill="#f3a0b6">♥️</text>
+      </svg>
+
+      <h1>I knew it! 😍</h1>
+      <p>You just made my day. 💕</p>
+
+      <button class="again" id="againBtn">Again? ↻</button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
